@@ -12,6 +12,14 @@ export interface ServiceArea {
   blurb: string;
 }
 
+// Copy the event labels from the existing Google Ads conversion actions.
+// Empty labels disable conversion events until the real values are supplied.
+export const googleAds = {
+  id: 'AW-16988518165',
+  quoteLabel: 'wgppCMX5x7UaEJXu4KQ_',
+  phoneLabel: '-4qcCI-QpMgdEJXu4KQ_',
+};
+
 export const site = {
   name: 'Candor Concrete',
   legalName: 'Candor Concrete Company LLC',

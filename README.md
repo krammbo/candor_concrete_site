@@ -87,3 +87,18 @@ and their edits commit to the repo — Vercel redeploys automatically (~1 min).
 - `@astrojs/sitemap` generates `sitemap-index.xml`; `robots.txt` points to it and
   disallows `/admin`.
 - Unique title/description/canonical/OG per page via `src/components/SEO.astro`.
+
+### Responsive service and homepage images
+
+Astro generates AVIF and WebP variants automatically when starting dev or building
+(`scripts/optimize-images.mjs`). Keep uploading service images through the CMS as
+usual; the original `/uploads/` paths in content stay unchanged. The homepage
+hero is read from `src/data/site.ts`. Restart dev after changing an image; production
+builds always pick up the current files.
+
+Generated files live in `public/optimized/` and `src/data/optimized-images.json`
+and are ignored by Git. Content hashes allow reuse on subsequent builds and give
+changed images new URLs. Variants are capped at 1440 pixels wide, with smaller
+400/640/960 pixel options; encoding quality is reduced when needed to target
+200 KB per file. Original files are retained. Service social previews use the
+37 KB branded `/og-default.jpg` rather than full-resolution uploads.

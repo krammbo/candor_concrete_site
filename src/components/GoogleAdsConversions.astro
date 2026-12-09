@@ -1,0 +1,36 @@
+---
+import { googleAds, site } from '../data/site';
+---
+
+<script define:vars={{ ads: googleAds, phoneHref: site.phoneHref }}>
+  (() => {
+    // Keep the native phone-link action working even when tracking is blocked.
+    document.addEventListener('click', (event) => {
+      const link = event.target instanceof Element ? event.target.closest('a[href]') : null;
+      if (!link || link.getAttribute('href') !== phoneHref || !ads.phoneLabel) return;
+      if (typeof window.gtag !== 'function') return;
+      window.gtag('event', 'conversion', {
+        send_to: `${ads.id}/${ads.phoneLabel}`,
+        transport_type: 'beacon',
+      });
+    });
+
+    if (window.location.pathname.replace(/\/$/, '') !== '/thank-you' || !ads.quoteLabel) return;
+    if (typeof window.gtag !== 'function') return;
+    try {
+      const key = 'candor:quote-submission';
+      const receipt = JSON.parse(sessionStorage.getItem(key) || 'null');
+      if (!receipt) return;
+      const age = Date.now() - receipt.createdAt;
+      // Consume the receipt so refreshes and repeat visits cannot count again.
+      sessionStorage.removeItem(key);
+      if (typeof receipt.id !== 'string' || !receipt.id || !Number.isFinite(age) || age < 0 || age > 30 * 60 * 1000) return;
+      window.gtag('event', 'conversion', {
+        send_to: `${ads.id}/${ads.quoteLabel}`,
+        transaction_id: receipt.id,
+      });
+    } catch {
+      // A blocked storage API must not disrupt the confirmation page.
+    }
+  })();
+</script>

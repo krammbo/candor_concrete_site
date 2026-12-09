@@ -20,3 +20,7 @@ pnpm-debug.log*
 # jetbrains / vscode
 .idea/
 .vscode/
+
+# Responsive images generated automatically by Astro
+public/optimized/
+src/data/optimized-images.json
