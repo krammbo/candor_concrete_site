@@ -18,8 +18,8 @@ faqs:
     answer: Poured concrete gives you a seamless surface with fewer weeds and less shifting over time, and it can be stamped or colored to mimic pavers or stone at a lower cost. We're happy to walk you through the trade-offs.
   - question: Can you match my patio to my house?
     answer: Absolutely. We offer a range of finishes, colors, and stamped patterns so your patio complements your home and existing landscaping.
-seoTitle: Concrete Patio Installation | Greenville, SC | Candor Concrete
-seoDescription: Custom concrete patio contractor serving Greenville, SC and the Upstate. Broom, colored & stamped patio finishes built on honesty and quality. Free estimates.
+seoTitle: Concrete Patios in Greenville, SC
+seoDescription: 'Custom concrete patios in Greenville, SC and the Upstate. Choose broom, colored or stamped finishes. Request a free estimate from Candor Concrete.'
 ---
 
 The right patio turns unused backyard space into the place you actually want to spend your evenings. Candor Concrete designs and pours custom patios that fit your yard, your home, and how you like to live outdoors.

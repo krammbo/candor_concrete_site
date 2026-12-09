@@ -6,6 +6,7 @@ import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import GoogleAdsConversions from '../components/GoogleAdsConversions.astro';
 import Analytics from '@vercel/analytics/astro';
+import MobileContactBar from '../components/MobileContactBar.astro';
 
 interface Props {
   title: string;
@@ -50,6 +51,7 @@ const { title, description, canonical, image, noindex, type } = Astro.props;
       <slot />
     </main>
     <Footer />
+    <MobileContactBar />
     <GoogleAdsConversions />
     <Analytics />
   </body>
