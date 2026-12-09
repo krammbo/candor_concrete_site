@@ -12,7 +12,10 @@ export default defineConfig({
   integrations: [
     { name: 'responsive-upload-images', hooks: { 'astro:config:setup': async () => { await optimizeImages(); } } },
     sitemap({
-      filter: (page) => !page.includes('/admin'),
+      filter: (page) => {
+        const pathname = new URL(page).pathname.replace(/\/$/, '');
+        return !page.includes('/admin') && pathname !== '/thank-you';
+      },
     }),
   ],
   vite: {

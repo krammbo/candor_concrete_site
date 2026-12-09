@@ -18,8 +18,8 @@ faqs:
     answer: A textured stamp adds grip, and we can add a non-slip additive to the sealer for pool decks and walkways where extra traction matters.
   - question: How do I maintain stamped concrete?
     answer: Stamped concrete is low-maintenance, just occasional cleaning and re-sealing every few years to keep the color rich and the surface protected. We'll walk you through it.
-seoTitle: Stamped Concrete Contractor | Greenville, SC | Candor Concrete
-seoDescription: Decorative stamped concrete in Greenville, SC. Patios, walkways, and pool decks that look like stone or brick at a fraction of the cost. Free estimates.
+seoTitle: Stamped Concrete in Greenville, SC
+seoDescription: 'Stamped concrete patios, walkways and pool decks in Greenville, SC. Explore stone and brick patterns with Candor Concrete. Free estimates.'
 ---
 
 Want the rich look of natural stone, brick, or wood plank without the price tag and upkeep? Stamped concrete delivers exactly that. Candor Concrete creates decorative stamped surfaces that elevate patios, walkways, pool decks, and driveways with custom patterns and colors.

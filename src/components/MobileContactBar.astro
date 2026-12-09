@@ -1,0 +1,25 @@
+---
+import Button from './Button.astro';
+import { site } from '../data/site';
+---
+
+<!-- Reserve space so the fixed bar never covers the end of the footer. -->
+<div class="mobile-contact-space sm:hidden" aria-hidden="true"></div>
+<nav aria-label="Quick contact" class="mobile-contact-bar fixed inset-x-0 bottom-0 z-40 border-t border-sand-dark bg-cream p-3 sm:hidden print:hidden">
+  <div class="mx-auto grid max-w-lg grid-cols-2 gap-3">
+    <Button href={site.phoneHref} variant="secondary" class="min-h-12 !px-3" aria-label={`Call Candor Concrete at ${site.phone}`}>
+      Call Now
+    </Button>
+    <Button href="/contact/" class="min-h-12 !px-3">Free Quote</Button>
+  </div>
+</nav>
+
+<style>
+  .mobile-contact-space {
+    height: calc(5rem + env(safe-area-inset-bottom, 0px));
+    flex-shrink: 0;
+  }
+  .mobile-contact-bar {
+    padding-bottom: calc(0.75rem + env(safe-area-inset-bottom, 0px));
+  }
+</style>

@@ -18,8 +18,8 @@ faqs:
     answer: A foundation is only as strong as what's beneath it. Poor compaction or drainage leads to settling and cracks. We take the time to prep, compact, and reinforce correctly so your foundation stays stable.
   - question: Do you handle permits and inspections?
     answer: We build to code and coordinate with inspections as needed. During your estimate we'll clarify exactly what's included for your specific project and location.
-seoTitle: Concrete Foundations & Slabs | Greenville, SC | Candor Concrete
-seoDescription: Concrete foundation and slab contractor in Greenville, SC. Garage slabs, additions & outbuilding foundations built level, square, and to code. Free estimates.
+seoTitle: Concrete Foundations in Greenville, SC
+seoDescription: 'Concrete foundations and slabs in Greenville, SC for garages, additions and outbuildings. Request a free estimate from Candor Concrete.'
 ---
 
 Everything you build sits on its foundation, so it has to be right. Candor Concrete pours foundations and slabs that are level, square, properly reinforced, and built to code, giving your project a base you can count on for the long haul.

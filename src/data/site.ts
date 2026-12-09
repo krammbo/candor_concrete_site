@@ -23,6 +23,7 @@ export const googleAds = {
 export const site = {
   name: 'Candor Concrete',
   legalName: 'Candor Concrete Company LLC',
+  licenseNumber: 'RBB51752',
   tagline: 'Built on Honesty. Focused on Quality.',
   description:
     'Candor Concrete delivers durable, high-quality residential concrete in Greenville, SC and the Upstate. Driveways, patios, foundations, stamped concrete & overlays, built on honesty, focused on quality.',
@@ -41,17 +42,14 @@ export const site = {
   emailHref: 'mailto:Info@candorcrete.com',
 
   address: {
-    // Optional public street address. Fill in to strengthen local SEO and match
-    // your Google Business Profile. Leave '' for a home-based / service-area-only
-    // business (the schema then omits streetAddress but keeps city + areaServed).
-    street: '' as string,
+    street: '300 Hawkins Rd' as string,
     city: 'Travelers Rest',
     region: 'SC',
     postalCode: '29690',
     country: 'US',
   },
-  // Approximate coordinates for Travelers Rest, SC (used in LocalBusiness schema).
-  geo: { latitude: 34.9668, longitude: -82.4363 },
+  // Business pin coordinates from the client's Google Maps listing.
+  geo: { latitude: 34.9746735, longitude: -82.4216968 },
 
   // Business hours, CONFIRM with client before launch. Used in schema + footer.
   hours: [
@@ -61,7 +59,7 @@ export const site = {
 
   social: {
     instagram: 'https://www.instagram.com/candorconcrete',
-    facebook: 'https://www.facebook.com/',
+    facebook: 'https://www.facebook.com/profile.php?id=61572450671162',
   },
 
   /**

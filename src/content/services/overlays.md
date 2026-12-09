@@ -18,8 +18,8 @@ faqs:
     answer: Overlays work best over structurally sound concrete. If your slab has surface wear, staining, or minor cracking but a solid base, an overlay is often the smart, budget-friendly choice. We'll assess it honestly during your estimate.
   - question: How long does an overlay last?
     answer: A properly applied and sealed overlay can last 10–20 years or more. Keeping it sealed and clean helps it look its best for the long haul.
-seoTitle: Concrete Overlays & Resurfacing | Greenville, SC | Candor Concrete
-seoDescription: Concrete overlay and resurfacing in Greenville, SC. Restore worn driveways, patios, and walkways without a full tear-out. Free honest estimates.
+seoTitle: Concrete Resurfacing in Greenville, SC
+seoDescription: 'Refresh worn driveways, patios and walkways with concrete overlays in Greenville, SC. Ask Candor Concrete about resurfacing and a free estimate.'
 ---
 
 Your concrete doesn't always need to be torn out and replaced. If the base is still sound but the surface is worn, stained, or dated, a concrete overlay can give it a fresh, durable finish for a fraction of the cost of a full replacement.

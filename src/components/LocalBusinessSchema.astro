@@ -41,6 +41,11 @@ const schema = {
   '@id': `${Astro.site}#business`,
   name: site.legalName,
   alternateName: site.name,
+  identifier: {
+    '@type': 'PropertyValue',
+    propertyID: 'South Carolina License Number',
+    value: site.licenseNumber,
+  },
   description: site.description,
   url: Astro.site?.toString(),
   telephone: site.phone,

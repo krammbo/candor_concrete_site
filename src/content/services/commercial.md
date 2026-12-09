@@ -18,8 +18,8 @@ faqs:
     answer: We understand downtime costs money. We'll plan the schedule around your operations as much as possible and keep you updated at every stage.
   - question: How do we get a commercial quote?
     answer: Reach out with your project details or plans and we'll arrange a site visit and a clear, itemized estimate.
-seoTitle: Commercial Concrete Contractor | Greenville, SC | Candor Concrete
-seoDescription: Commercial concrete contractor in Greenville, SC. Slabs, sidewalks, curbs, pads & ADA approaches built to spec, on schedule. Request a quote.
+seoTitle: Commercial Concrete in Greenville, SC
+seoDescription: 'Commercial concrete in Greenville, SC: slabs, sidewalks, curbs and equipment pads. Contact Candor Concrete for a project quote.'
 ---
 
 Businesses need concrete work that's done right, done on time, and built to handle heavy use. Candor Concrete brings the same honesty and craftsmanship from our residential work to commercial projects across Greenville and the Upstate.
